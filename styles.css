@@ -1,0 +1,248 @@
+/* ==========================================================================
+   CSS Personalizzato per il Report VQR (Miglioramenti Desktop)
+   Tutte le modifiche layout significative sono protette da media query 
+   per preservare la visualizzazione smartphone originaria.
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. Regole Generali e Tipografia (Desktop)
+   -------------------------------------------------------------------------- */
+@media (min-width: 992px) {
+  body {
+    font-size: 16px;
+    line-height: 1.65;
+    background-color: #fcfcfd; /* Sfondo leggermente caldo */
+    color: #2d3748;
+  }
+
+  /* Centra e limita la larghezza massima del container principale su desktop */
+  .main-container {
+    max-width: 1140px !important;
+    margin: 0 auto !important;
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+  }
+
+  /* Ottimizzazione lunghezza righe per facilitare la lettura */
+  .toc-content p, 
+  .toc-content li {
+    max-width: 75ch; /* Limite ottimale per la lettura (circa 700px) */
+    margin-bottom: 1.25em;
+  }
+
+  /* Spaziatura dei titoli */
+  .toc-content h1.title {
+    margin-top: 1.5em;
+    margin-bottom: 0.8em;
+    font-weight: 700;
+    color: #1a202c;
+  }
+
+  .toc-content h2 {
+    margin-top: 1.8em;
+    margin-bottom: 0.6em;
+    font-weight: 600;
+    color: #2d3748;
+    border-bottom: 1px solid #e2e8f0;
+    padding-bottom: 8px;
+  }
+
+  .toc-content h3 {
+    margin-top: 1.5em;
+    font-weight: 600;
+    color: #4a5568;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   2. Barra di Navigazione (Navbar)
+   -------------------------------------------------------------------------- */
+@media (min-width: 768px) {
+  .navbar-default {
+    background-color: #ffffff !important;
+    border-bottom: 1px solid #e2e8f0 !important;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05) !important;
+  }
+
+  .navbar-default .navbar-brand {
+    color: #1a202c !important;
+    font-weight: 700 !important;
+    font-size: 1.15rem !important;
+    letter-spacing: -0.02em;
+    transition: color 0.2s ease;
+  }
+
+  .navbar-default .navbar-brand:hover {
+    color: #4682B4 !important; /* Steelblue */
+  }
+
+  .navbar-default .navbar-nav > li > a {
+    color: #4a5568 !important;
+    font-weight: 500 !important;
+    padding-top: 18px !important;
+    padding-bottom: 18px !important;
+    transition: all 0.2s ease !important;
+  }
+
+  .navbar-default .navbar-nav > li > a:hover,
+  .navbar-default .navbar-nav > li > a:focus {
+    color: #4682B4 !important; /* Steelblue */
+    background-color: transparent !important;
+  }
+
+  .navbar-default .navbar-nav > .active > a,
+  .navbar-default .navbar-nav > .active > a:hover,
+  .navbar-default .navbar-nav > .active > a:focus {
+    color: #ffffff !important;
+    background-color: #4682B4 !important; /* Steelblue attivo */
+    border-radius: 4px;
+    margin-top: 8px;
+    margin-bottom: 8px;
+    padding-top: 10px !important;
+    padding-bottom: 10px !important;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   3. Sommario Fluttuante (TOCify Sidebar)
+   -------------------------------------------------------------------------- */
+@media (min-width: 992px) {
+  #TOC {
+    margin-top: 40px !important;
+    border: none !important;
+    border-radius: 8px !important;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04) !important;
+    background-color: #ffffff !important;
+    padding: 12px 0 !important;
+    position: fixed !important;
+    overflow-y: auto;
+  }
+
+  /* Elementi della lista TOC */
+  .tocify-item {
+    color: #4a5568 !important;
+    border: none !important;
+    padding: 8px 20px !important;
+    font-size: 14px !important;
+    background: transparent !important;
+    transition: all 0.15s ease !important;
+  }
+
+  .tocify-item:hover {
+    background-color: #f7fafc !important;
+    color: #4682B4 !important; /* Steelblue */
+    padding-left: 24px !important;
+  }
+
+  /* Stato Attivo (Selezionato) */
+  .tocify-item.active {
+    background-color: #f0f8ff !important; /* AliceBlue tint */
+    color: #4682B4 !important; /* Steelblue */
+    font-weight: 600 !important;
+    border-left: 3px solid #4682B4 !important; /* Indicatore verticale */
+    padding-left: 17px !important;
+  }
+
+  .tocify-subheader {
+    padding-left: 10px !important;
+  }
+
+  .tocify-subheader .tocify-item {
+    font-size: 13px !important;
+    padding: 6px 20px !important;
+  }
+
+  .tocify-subheader .tocify-item.active {
+    border-left: 2px solid #4682B4 !important;
+    padding-left: 18px !important;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   4. Tabelle di dati (knitr::kable)
+   -------------------------------------------------------------------------- */
+@media (min-width: 992px) {
+  /* Contenitore tabella per evitare overflow e gestire allineamento */
+  .toc-content table, 
+  .toc-content table.table {
+    max-width: 800px !important;
+    width: auto !important;
+    margin: 2em 0 2.5em 0 !important; /* Allineato a sinistra con il testo */
+    border-collapse: separate !important;
+    border-spacing: 0 !important;
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 8px !important;
+    overflow: hidden !important;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.02), 0 2px 4px -1px rgba(0, 0, 0, 0.02) !important;
+  }
+
+  /* Intestazione th */
+  .toc-content table.table th, 
+  .toc-content table th {
+    background-color: #f8fafc !important;
+    color: #334155 !important;
+    font-weight: 600 !important;
+    font-size: 14px !important;
+    border-bottom: 2px solid #e2e8f0 !important;
+    padding: 12px 18px !important;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+
+  /* Celle td */
+  .toc-content table.table td, 
+  .toc-content table td {
+    padding: 12px 18px !important;
+    font-size: 14px !important;
+    border-bottom: 1px solid #f1f5f9 !important;
+    color: #475569 !important;
+  }
+
+  /* Ultima riga senza bordo inferiore */
+  .toc-content table tbody tr:last-child td {
+    border-bottom: none !important;
+  }
+
+  /* Righe alternate */
+  .toc-content table.table tbody tr:nth-of-type(odd) {
+    background-color: #fafbfc !important;
+  }
+
+  /* Effetto hover sulle righe */
+  .toc-content table.table tbody tr:hover {
+    background-color: #f8fafc !important;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   5. Figure e Immagini (Grafici R / ggplot)
+   -------------------------------------------------------------------------- */
+@media (min-width: 992px) {
+  /* Contenitore e tag img */
+  .toc-content img, 
+  .toc-content .figure img {
+    max-width: 800px !important; /* Impedisce che si allarghino all'infinito */
+    width: 100% !important;
+    height: auto !important;
+    border-radius: 8px !important;
+    border: 1px solid #e2e8f0 !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05) !important;
+    margin: 1.5em 0 !important;
+  }
+
+  .toc-content .figure {
+    margin: 2.5em 0 !important;
+  }
+
+  /* Didascalie delle figure */
+  .toc-content .caption, 
+  .toc-content p.caption {
+    font-style: italic !important;
+    color: #64748b !important;
+    font-size: 13.5px !important;
+    margin-top: 8px !important;
+    margin-bottom: 1.5em !important;
+    max-width: 800px !important;
+    line-height: 1.5 !important;
+  }
+}
