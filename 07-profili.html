@@ -35,8 +35,6 @@
 <script src="site_libs/navigation-1.1/tabsets.js"></script>
 <link href="site_libs/highlightjs-9.12.0/default.css" rel="stylesheet" />
 <script src="site_libs/highlightjs-9.12.0/highlight.js"></script>
-<script src="site_libs/kePrint-0.0.1/kePrint.js"></script>
-<link href="site_libs/lightable-0.0.1/lightable.css" rel="stylesheet" />
 
 <style type="text/css">
   code{white-space: pre-wrap;}
@@ -365,268 +363,25 @@ div.tocify {
 </div>
 
 
-<p>La VQR non valuta il Dipartimento come un blocco unico, ma distingue i risultati di tre popolazioni di personale (i profili): il personale stabile (profilo a), il personale reclutato o promosso nel periodo (profilo b) e il dipartimento nel suo insieme (profilo a+b). Dall’analisi emerge che il personale stabile ha una performance superiore, con un R pari a 1.05 (sopra la media nazionale) e una quota rilevante di prodotti eccellenti, mentre i nuovi assunti/promossi registrano un R pari a 0.96 (sotto la media nazionale). Il confronto diretto mostra che la differenza di 0.09 punti sull’indicatore R è statisticamente significativa (l’intervallo di confidenza al 95% della differenza è <span class="math inline">\([0,03 \ ; \ 0,15]\)</span>).</p>
-<div id="che-cosa-stiamo-misurando" class="section level2">
-<h2>Che cosa stiamo misurando</h2>
-<ul>
-<li><strong>Profilo a (personale stabile)</strong>: docenti che hanno mantenuto lo stesso ruolo per tutto il quinquennio 2020–2024. Per Giurisprudenza rappresentano 54 docenti equivalenti (135 prodotti attesi).</li>
-<li><strong>Profilo b (reclutati/promossi)</strong>: docenti assunti o promossi (passaggi a ricercatore, associato o ordinario) nel quinquennio. Per Giurisprudenza rappresentano 104.4 docenti equivalenti (261 prodotti attesi), pari al 66% della forza valutata in questo ciclo.</li>
-<li><strong>Profilo a+b (totale)</strong>: l’unione delle due componenti, pari a 158.4 docenti equivalenti (396 prodotti attesi).</li>
-</ul>
-</div>
+<p>La VQR distingue i risultati di tre popolazioni di personale (i profili): il personale stabile (profilo a), il personale reclutato o promosso nel periodo (profilo b) e il dipartimento nel suo insieme (profilo a+b). Dall’analisi emerge che il personale stabile ha un R pari a 1.05 e una quota rilevante di prodotti eccellenti, mentre i nuovi assunti/promossi registrano un R pari a 0.96. Il confronto diretto mostra che la differenza di 0.09 punti sull’indicatore R è statisticamente significativa (l’intervallo di confidenza al 95% della differenza è [0,03; 0,15]).</p>
 <div id="la-qualità-dei-prodotti-nei-profili" class="section level2">
 <h2>La qualità dei prodotti nei profili</h2>
-<p>Il grafico seguente mostra l’indicatore R del Dipartimento per i tre profili rispetto alla media nazionale di area (linea verticale = 1).</p>
 <div class="figure">
 <img src="07-profili_files/figure-html/forest-1.png" alt="Indicatore R del Dipartimento (punto, con barra di incertezza) per i tre profili di personale. Linea verticale = media nazionale (R = 1). Punti in blu (in media)." width="1200" />
 <p class="caption">
 Indicatore R del Dipartimento (punto, con barra di incertezza) per i tre profili di personale. Linea verticale = media nazionale (R = 1). Punti in blu (in media).
 </p>
 </div>
-<p>Il personale stabile (profilo a) si attesta su livelli di eccellenza (<span class="math inline">\(R = 1,05\)</span>), mentre la componente legata al nuovo reclutamento e ai passaggi di carriera (profilo b, che rappresenta i due terzi del Dipartimento) registra una performance inferior (<span class="math inline">\(R = 0,96\)</span>), riportando la media complessiva del dipartimento a <span class="math inline">\(0,99\)</span>.</p>
-<p><em>Nota statistica</em>: Sebbene singolarmente ciascun profilo abbia una barra di incertezza che attraversa l’1 (media nazionale) per via delle dimensioni del campione, il confronto statistico diretto tra i due profili rivela che essi sono significativamente diversi l’uno dall’altro. L’intervallo di confidenza al 95% della differenza (<span class="math inline">\(R_a - R_b\)</span>) è pari a <span class="math inline">\([0,03 \ ; \ 0,15]\)</span> e non contiene lo zero.</p>
-</div>
-<div id="tabella-di-sintesi" class="section level2">
-<h2>Tabella di sintesi</h2>
-<p>La tabella seguente riporta gli indicatori del Dipartimento e i benchmark territoriali (Campania e Napoli) per ciascuno dei tre profili.</p>
-<table class="table" style="width: auto !important; ">
-<caption>
-Indicatori di qualità e dimensioni del Dipartimento per profilo di personale.
-</caption>
-<thead>
-<tr>
-<th style="text-align:left;">
-Profilo
-</th>
-<th style="text-align:center;">
-Docenti eq.
-</th>
-<th style="text-align:center;">
-Prodotti attesi
-</th>
-<th style="text-align:center;">
-R
-</th>
-<th style="text-align:left;">
-Intervallo 95%
-</th>
-<th style="text-align:center;">
-Campania
-</th>
-<th style="text-align:center;">
-Napoli
-</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align:left;background-color: rgba(207, 226, 255, 255) !important;">
-a (Personale stabile)
-</td>
-<td style="text-align:center;background-color: rgba(207, 226, 255, 255) !important;">
-54.0
-</td>
-<td style="text-align:center;background-color: rgba(207, 226, 255, 255) !important;">
-135
-</td>
-<td style="text-align:center;background-color: rgba(207, 226, 255, 255) !important;">
-1.05
-</td>
-<td style="text-align:left;background-color: rgba(207, 226, 255, 255) !important;">
-0.89–1.11
-</td>
-<td style="text-align:center;background-color: rgba(207, 226, 255, 255) !important;">
-0.94
-</td>
-<td style="text-align:center;background-color: rgba(207, 226, 255, 255) !important;">
-0.99
-</td>
-</tr>
-<tr>
-<td style="text-align:left;background-color: rgba(207, 226, 255, 255) !important;">
-b (Reclutati/Promossi)
-</td>
-<td style="text-align:center;background-color: rgba(207, 226, 255, 255) !important;">
-104.4
-</td>
-<td style="text-align:center;background-color: rgba(207, 226, 255, 255) !important;">
-261
-</td>
-<td style="text-align:center;background-color: rgba(207, 226, 255, 255) !important;">
-0.96
-</td>
-<td style="text-align:left;background-color: rgba(207, 226, 255, 255) !important;">
-0.93–1.07
-</td>
-<td style="text-align:center;background-color: rgba(207, 226, 255, 255) !important;">
-0.96
-</td>
-<td style="text-align:center;background-color: rgba(207, 226, 255, 255) !important;">
-0.96
-</td>
-</tr>
-<tr>
-<td style="text-align:left;background-color: rgba(207, 226, 255, 255) !important;">
-a+b (Totale Dipartimento)
-</td>
-<td style="text-align:center;background-color: rgba(207, 226, 255, 255) !important;">
-158.4
-</td>
-<td style="text-align:center;background-color: rgba(207, 226, 255, 255) !important;">
-396
-</td>
-<td style="text-align:center;background-color: rgba(207, 226, 255, 255) !important;">
-0.99
-</td>
-<td style="text-align:left;background-color: rgba(207, 226, 255, 255) !important;">
-0.93–1.07
-</td>
-<td style="text-align:center;background-color: rgba(207, 226, 255, 255) !important;">
-0.95
-</td>
-<td style="text-align:center;background-color: rgba(207, 226, 255, 255) !important;">
-0.97
-</td>
-</tr>
-</tbody>
-</table>
 </div>
 <div id="classi-di-merito" class="section level2">
 <h2>Classi di merito</h2>
-<p>Il divario tra le due componenti del Dipartimento è guidato principalmente dalla differente quota di prodotti valutati nelle classi più elevate (A e B).</p>
+<p>Il divario tra le due componenti del Dipartimento è guidato principalmente dalla differente quota di prodotti valutati nelle classi più elevate (A e B). Come mostra il grafico, il personale stabile (profilo a) presenta oltre il 37% di prodotti in classe A, contro appena il 18,4% del profilo b. Quest’ultimo mostra una concentrazione molto alta nelle classi medie B e C. Il profilo b registra lo 0% di prodotti in classe E (scarsa), mentre il profilo a ne presenta il 2,2%. Questo indica che il reclutamento ha garantito una solida base qualitativa priva di gravi cedimenti, ma non ha ancora espresso punte di eccellenza.</p>
 <div class="figure">
 <img src="07-profili_files/figure-html/classi-1.png" alt="Distribuzione percentuale dei prodotti nelle classi di merito per il personale stabile (verde) e i nuovi assunti/promossi (blu)." width="1200" />
 <p class="caption">
 Distribuzione percentuale dei prodotti nelle classi di merito per il personale stabile (verde) e i nuovi assunti/promossi (blu).
 </p>
 </div>
-<p>Come mostra il grafico, il personale stabile (profilo a) presenta oltre il 37% di prodotti in classe A, contro appena il 18,4% del profilo b. Quest’ultimo mostra una concentrazione molto alta nelle classi medie B e C. Il profilo b registra lo 0% di prodotti in classe E (scarsa), mentre il profilo a ne presenta il 2,2%. Questo indica che il reclutamento recente ha garantito una solida base qualitativa priva di gravi cedimenti, ma non ha ancora espresso punte di eccellenza.</p>
-</div>
-<div id="i-settori-disciplinari" class="section level2">
-<h2>I settori disciplinari</h2>
-<p>Scendendo al dettaglio dei singoli settori (GSD), la tabella seguente confronta l’indicatore R per i profili stabili (a) e nuovi/promossi (b) nei settori che dispongono di un numero sufficiente di pubblicazioni per il personale stabile (soglia minima di 10 prodotti).</p>
-<table class="table" style="width: auto !important; ">
-<caption>
-Confronto dell’indicatore R tra stabili (a) e nuovi/promossi (b) per i settori confrontabili.
-</caption>
-<thead>
-<tr>
-<th style="text-align:left;">
-Settore
-</th>
-<th style="text-align:center;">
-R Stabili (a)
-</th>
-<th style="text-align:center;">
-R Nuovi/Promossi (b)
-</th>
-<th style="text-align:center;">
-Divario
-</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align:left;background-color: rgba(207, 226, 255, 255) !important;">
-Filosofia del diritto
-</td>
-<td style="text-align:center;background-color: rgba(207, 226, 255, 255) !important;">
-1.08
-</td>
-<td style="text-align:center;background-color: rgba(207, 226, 255, 255) !important;">
-0.93
-</td>
-<td style="text-align:center;background-color: rgba(207, 226, 255, 255) !important;">
-0.15
-</td>
-</tr>
-<tr>
-<td style="text-align:left;background-color: rgba(207, 226, 255, 255) !important;">
-Diritto penale
-</td>
-<td style="text-align:center;background-color: rgba(207, 226, 255, 255) !important;">
-0.90
-</td>
-<td style="text-align:center;background-color: rgba(207, 226, 255, 255) !important;">
-0.76
-</td>
-<td style="text-align:center;background-color: rgba(207, 226, 255, 255) !important;">
-0.14
-</td>
-</tr>
-<tr>
-<td style="text-align:left;background-color: rgba(207, 226, 255, 255) !important;">
-Diritto costituzionale e pubblico
-</td>
-<td style="text-align:center;background-color: rgba(207, 226, 255, 255) !important;">
-1.08
-</td>
-<td style="text-align:center;background-color: rgba(207, 226, 255, 255) !important;">
-0.96
-</td>
-<td style="text-align:center;background-color: rgba(207, 226, 255, 255) !important;">
-0.12
-</td>
-</tr>
-<tr>
-<td style="text-align:left;background-color: rgba(207, 226, 255, 255) !important;">
-Diritto romano e fondamenti del diritto europeo
-</td>
-<td style="text-align:center;background-color: rgba(207, 226, 255, 255) !important;">
-1.14
-</td>
-<td style="text-align:center;background-color: rgba(207, 226, 255, 255) !important;">
-1.05
-</td>
-<td style="text-align:center;background-color: rgba(207, 226, 255, 255) !important;">
-0.09
-</td>
-</tr>
-<tr>
-<td style="text-align:left;background-color: rgba(207, 226, 255, 255) !important;">
-NA
-</td>
-<td style="text-align:center;background-color: rgba(207, 226, 255, 255) !important;">
-1.05
-</td>
-<td style="text-align:center;background-color: rgba(207, 226, 255, 255) !important;">
-0.96
-</td>
-<td style="text-align:center;background-color: rgba(207, 226, 255, 255) !important;">
-0.09
-</td>
-</tr>
-<tr>
-<td style="text-align:left;background-color: rgba(207, 226, 255, 255) !important;">
-Diritto del lavoro
-</td>
-<td style="text-align:center;background-color: rgba(207, 226, 255, 255) !important;">
-1.09
-</td>
-<td style="text-align:center;background-color: rgba(207, 226, 255, 255) !important;">
-1.02
-</td>
-<td style="text-align:center;background-color: rgba(207, 226, 255, 255) !important;">
-0.07
-</td>
-</tr>
-<tr>
-<td style="text-align:left;background-color: rgba(207, 226, 255, 255) !important;">
-Diritto privato
-</td>
-<td style="text-align:center;background-color: rgba(207, 226, 255, 255) !important;">
-1.19
-</td>
-<td style="text-align:center;background-color: rgba(207, 226, 255, 255) !important;">
-1.13
-</td>
-<td style="text-align:center;background-color: rgba(207, 226, 255, 255) !important;">
-0.06
-</td>
-</tr>
-</tbody>
-</table>
-<p>In tutti e sei i settori confrontabili del Dipartimento, il personale stabile (profilo a) ha ottenuto un punteggio superiore rispetto a quello dei nuovi assunti/promossi (profilo b). Il divario maggiore si registra in Filosofia del diritto (<span class="math inline">\(+0,15\)</span>) e in Diritto penale (<span class="math inline">\(+0,14\)</span>), mentre è più contenuto in Diritto privato (<span class="math inline">\(+0,06\)</span>). Questo dimostra che il divario di performance non è una anomalia di un singolo settore, ma una caratteristica trasversale e sistemica del Dipartimento in questo ciclo di valutazione.</p>
 </div>
 
 

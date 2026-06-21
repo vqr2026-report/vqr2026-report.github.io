@@ -370,17 +370,14 @@ div.tocify {
 <h2>Forze e debolezze</h2>
 <p>I settori la cui barra di incertezza resta tutta a destra dell’1 hanno un vantaggio reale sulla media del proprio campo, quelli tutta a sinistra uno svantaggio reale; se la barra attraversa l’1 il settore è in linea con la media (cfr. Glossario, voce Esito). Il quadro interno di Giurisprudenza è in larga parte allineato alla media nazionale, con debolezze in diritto tributario e nell’area penalistica (penale e processuale penale) ed eccellenze in diritto romano, commerciale e privato.</p>
 <div class="figure">
-<img src="02-settori_files/figure-html/forest-1.png" alt="Per ogni GSD: indicatore R con intervallo di confidenza al 95%. La linea verticale è la media nazionale del settore (R = 1). Punti in rosso (sotto la media), blu (in media), verde (sopra)." width="1200" />
+<img src="02-settori_files/figure-html/forest-1.png" alt="Per ogni settore: indicatore R con intervallo di confidenza al 95%. La linea verticale è la media nazionale di riferimento (R = 1). Punti in rosso (sotto la media), blu (in media), verde (sopra)." width="1200" />
 <p class="caption">
-Per ogni GSD: indicatore R con intervallo di confidenza al 95%. La linea verticale è la media nazionale del settore (R = 1). Punti in rosso (sotto la media), blu (in media), verde (sopra).
+Per ogni settore: indicatore R con intervallo di confidenza al 95%. La linea verticale è la media nazionale di riferimento (R = 1). Punti in rosso (sotto la media), blu (in media), verde (sopra).
 </p>
 </div>
-</div>
-<div id="tabella-di-sintesi" class="section level2">
-<h2>Tabella di sintesi</h2>
 <table class="table" style="width: auto !important; ">
 <caption>
-GSD di Giurisprudenza Federico II (a+b), raggruppati per esito: dai settori sopra la media a quelli sotto la media.
+Settori di Giurisprudenza Federico II (a+b), raggruppati per esito: dai settori sopra la media a quelli sotto la media (inclusa la componente economica, Area 13a).
 </caption>
 <thead>
 <tr>
@@ -451,6 +448,23 @@ Diritto romano e fondamenti del diritto europeo
 </td>
 <td style="text-align:left;background-color: rgba(212, 237, 218, 255) !important;">
 sopra la media
+</td>
+</tr>
+<tr>
+<td style="text-align:left;background-color: rgba(207, 226, 255, 255) !important;">
+Economia (Area 13a)
+</td>
+<td style="text-align:center;background-color: rgba(207, 226, 255, 255) !important;">
+15
+</td>
+<td style="text-align:center;background-color: rgba(207, 226, 255, 255) !important;">
+1.08
+</td>
+<td style="text-align:center;background-color: rgba(207, 226, 255, 255) !important;">
+0.96–1.2
+</td>
+<td style="text-align:left;background-color: rgba(207, 226, 255, 255) !important;">
+in media
 </td>
 </tr>
 <tr>
@@ -643,17 +657,16 @@ sotto la media
 </tbody>
 </table>
 </div>
-<div id="da-dove-viene-il-voto-del-dipartimento" class="section level2">
-<h2>Da dove viene il voto del Dipartimento</h2>
-<p>Il voto complessivo del Dipartimento è la media dei voti delle sue componenti, pesata sui prodotti attesi: ogni unità incide sul risultato finale in proporzione alla sua dimensione e a quanto si discosta dalla media nazionale della propria area. Qui consideriamo sia i settori giuridici (Area 12) sia la componente economica (Area 13a). Il grafico misura questo impatto in punti dell’indicatore R: in verde i settori giuridici che spingono il voto verso l’alto, in rosso quelli che lo tirano verso il basso, in arancione la componente economica. Nel complesso il Dipartimento resta in linea con la media nazionale (R ≈ 0.99).</p>
+<div id="scomposizione-dellimpatto" class="section level2">
+<h2>Scomposizione dell’impatto</h2>
+<p>Il voto complessivo del Dipartimento è la media dei voti delle sue componenti, pesata sui prodotti attesi: ogni unità incide sul risultato finale in proporzione alla sua dimensione e a quanto si discosta dalla media nazionale della propria area. Il grafico misura questo impatto in punti dell’indicatore R, dove un punto equivale a un centesimo: un valore di +2,7 significa che quel settore alza l’indicatore complessivo del Dipartimento di 0,027, mentre un valore negativo lo abbassa nella stessa misura. In verde le componenti che spingono il voto verso l’alto, in rosso quelle che lo tirano verso il basso.</p>
 <div class="figure">
-<img src="02-settori_files/figure-html/impatto-fig-1.png" alt="Impatto di ogni componente sul voto complessivo del Dipartimento, in punti dell'indicatore R, pesato sui prodotti attesi. Ogni unità è misurata rispetto alla media nazionale della propria area. Verde = settore giuridico che solleva il voto, rosso = che lo abbassa, arancione = componente economica (Area 13a); la linea verticale è lo zero." width="1200" />
+<img src="02-settori_files/figure-html/impatto-fig-1.png" alt="Impatto di ogni componente sul voto complessivo del Dipartimento, in punti centesimali dell'indicatore R, pesato sui prodotti attesi. Ogni unità è misurata rispetto alla media nazionale della propria area. Verde = componente che solleva il voto, rosso = che lo abbassa; la linea verticale è lo zero (nessun impatto)." width="1200" />
 <p class="caption">
-Impatto di ogni componente sul voto complessivo del Dipartimento, in punti dell’indicatore R, pesato sui prodotti attesi. Ogni unità è misurata rispetto alla media nazionale della propria area. Verde = settore giuridico che solleva il voto, rosso = che lo abbassa, arancione = componente economica (Area 13a); la linea verticale è lo zero.
+Impatto di ogni componente sul voto complessivo del Dipartimento, in punti centesimali dell’indicatore R, pesato sui prodotti attesi. Ogni unità è misurata rispetto alla media nazionale della propria area. Verde = componente che solleva il voto, rosso = che lo abbassa; la linea verticale è lo zero (nessun impatto).
 </p>
 </div>
-<p>Il quadro non cambia: pochi grandi settori giuridici di forza (Diritto privato, romano e del lavoro) bilanciano quasi per intero le debolezze, di cui la maggiore è Diritto tributario, seguito dall’area penalistica. La componente economica, sopra la media del proprio campo, aggiunge un piccolo contributo positivo, in linea con il suo peso ridotto (15 prodotti attesi su 411).</p>
-<p>Per i settori giuridici l’impatto si scompone in due cause, che la tabella tiene distinte: la performance (quanto il settore rende rispetto ai suoi pari nazionali) e la severità del campo (quanto quel settore è giudicato severamente in tutta Italia). Lo scarto del Dipartimento sotto la media nasce soprattutto dalla performance di alcuni settori grandi, più che dall’essere in campi severi. Per la componente economica, valutata in un’area distinta, questa scomposizione non si applica.</p>
+<p>Per i settori giuridici l’impatto si scompone in due cause che la tabella tiene distinte: la performance (quanto il settore rende rispetto ai suoi pari nazionali) e la severità del campo (quanto quel settore è giudicato severamente in tutta Italia). Lo scarto del Dipartimento sotto la media nasce soprattutto dalla performance di alcuni settori grandi, più che dall’essere in campi severi. Per la componente economica, valutata in un’area distinta, questa scomposizione non si applica.</p>
 <table class="table" style="width: auto !important; ">
 <caption>
 Impatto di ogni componente sul voto del Dipartimento (in punti dell’indicatore R) e, per i settori giuridici, la scomposizione in performance e severità del campo. Ogni unità è misurata rispetto alla media nazionale della propria area. Ordinate dal contributo più positivo al più negativo.
